@@ -1,0 +1,12 @@
+{
+  "name": "silent-webfonts",
+  "version": "0.1.0",
+  "description": "Webfonts fail silently — a face you did not request renders as something else, with no error anywhere. How to request every face you use, and how to measure what actually loaded.",
+  "author": {
+    "name": "Alex Wong",
+    "url": "https://github.com/aleexwong"
+  },
+  "repository": "https://github.com/aleexwong/claude-skills",
+  "license": "MIT",
+  "keywords": ["typography", "webfonts", "css", "google-fonts", "frontend", "verification"]
+}

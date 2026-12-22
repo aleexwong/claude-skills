@@ -22,6 +22,47 @@ old editor extension versions, simulators, worktrees, and package caches.
 
 Deletions are permanent and don't go through the Trash, so read each list before you approve it.
 
+## Results from the session it came from
+
+One developer's Mac with a 460 GB disk:
+
+| | Before | After |
+|---|---|---|
+| Free space | 23 GB | 126 GB |
+| Disk used | 95% | 71% |
+
+**About 73 GB of that came from deletions.** The other 30 GB or so was released while the
+first scan was running, before anything was deleted, so it isn't counted.
+
+| What was deleted | Free space gained |
+|---|---|
+| iOS simulators and runtimes | about 18 GB |
+| Superseded VS Code and Cursor extension versions | about 13 GB |
+| Old git worktrees and leftover downloads | about 12 GB |
+| npm cache and Playwright browsers | about 12 GB |
+| Old code projects, after moving them to GitHub | about 5 GB |
+| Unused apps, app caches and old CLI versions | about 5 GB |
+| Data left by an uninstalled editor | about 4 GB |
+| Outdated app update downloads | about 4 GB |
+| Leftovers from other tools, and one project's packages | about 2 GB |
+
+Rows are rounded changes in free space, so they don't add up exactly. This is one machine,
+not a benchmark: what you get back depends on what you have installed.
+
+## What that session improved
+
+Each of these went wrong, or nearly did, and is now a rule or a check in the skill:
+
+- **"Old" can still be in use.** A chat app was running from the version that looked
+  outdated, so the skill checks running processes before deleting.
+- **Deleted isn't always gone.** Xcode stopped listing two iOS runtimes while 17 GB of
+  their files stayed on disk, so the skill measures again afterwards.
+- **Some leftover updates are new.** Three of six were newer than the installed app, so the
+  skill compares versions first.
+- **Name matching reaches too far.** A search for one app's leftovers also matched iCloud
+  folders, so the skill reads the matches first and leaves iCloud alone.
+- **The in-use check is faster.** Skipping network name lookups cut `lsof` to under a second.
+
 ## The script
 
 `stale_extensions.py` only lists what it finds unless you add `--delete`. From this folder:

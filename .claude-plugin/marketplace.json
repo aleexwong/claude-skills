@@ -25,6 +25,21 @@
       "description": "Makes a site readable and callable by AI agents: Markdown mirrors, content negotiation, llms.txt, prerendered answers, and an MCP server."
     },
     {
+      "name": "browser-boundaries",
+      "source": "./browser-boundaries",
+      "description": "Three boundaries a browser app has to get right: what it spends on metered vendor APIs, what it can actually enforce, and what it keeps for a user who has not signed in yet."
+    },
+    {
+      "name": "programmatic-seo",
+      "source": "./programmatic-seo",
+      "description": "Generate a cluster of landing pages from one config list, with the validation gates, internal linking and prerender checks that keep them from reading as thin duplicates."
+    },
+    {
+      "name": "silent-webfonts",
+      "source": "./silent-webfonts",
+      "description": "Webfonts fail silently: request every face you use, and measure what actually loaded instead of trusting an availability check."
+    },
+    {
       "name": "mac-disk-cleanup",
       "source": "./mac-disk-cleanup",
       "description": "Finds what is using disk space on a Mac and safely deletes it, one approved item at a time."

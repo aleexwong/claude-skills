@@ -1,0 +1,12 @@
+{
+  "name": "programmatic-seo",
+  "version": "0.1.0",
+  "description": "Generate a cluster of landing pages from one config list — and the validation gates, internal linking and prerender checks that keep them from reading as thin duplicates.",
+  "author": {
+    "name": "Alex Wong",
+    "url": "https://github.com/aleexwong"
+  },
+  "repository": "https://github.com/aleexwong/claude-skills",
+  "license": "MIT",
+  "keywords": ["seo", "pseo", "landing-pages", "sitemap", "schema-org", "prerender", "content-quality"]
+}
