@@ -29,6 +29,7 @@ npx skills add aleexwong/claude-skills --skill design-taste
 | [design-taste](plugins/design-taste) | Elicits your personal design taste through structured A/B rounds and produces a reusable taste doc. |
 | [working-practices](plugins/working-practices) | Three engineering disciplines: verify before claiming, keep project memory, hold one source of truth. |
 | [agent-legible](plugins/agent-legible) | Makes a site readable and callable by AI agents — Markdown mirrors, llms.txt, prerendered answers, MCP. |
+| [mac-disk-cleanup](plugins/mac-disk-cleanup) | Finds what is using disk space on a Mac and safely deletes it, one approved item at a time. |
 
 ## See it run
 

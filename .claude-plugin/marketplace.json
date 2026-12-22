@@ -23,6 +23,11 @@
       "name": "agent-legible",
       "source": "./agent-legible",
       "description": "Makes a site readable and callable by AI agents: Markdown mirrors, content negotiation, llms.txt, prerendered answers, and an MCP server."
+    },
+    {
+      "name": "mac-disk-cleanup",
+      "source": "./mac-disk-cleanup",
+      "description": "Finds what is using disk space on a Mac and safely deletes it, one approved item at a time."
     }
   ]
 }
