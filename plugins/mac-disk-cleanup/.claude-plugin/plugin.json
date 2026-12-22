@@ -1,0 +1,12 @@
+{
+  "name": "mac-disk-cleanup",
+  "version": "0.1.0",
+  "description": "Find what is using disk space on a Mac and safely delete it, one approved item at a time.",
+  "author": {
+    "name": "Alex Wong",
+    "url": "https://github.com/aleexwong"
+  },
+  "repository": "https://github.com/aleexwong/claude-skills",
+  "license": "MIT",
+  "keywords": ["macos", "disk-space", "cleanup", "storage", "cache", "git-worktrees"]
+}

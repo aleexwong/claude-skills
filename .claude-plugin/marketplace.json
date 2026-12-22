@@ -38,6 +38,11 @@
       "name": "silent-webfonts",
       "source": "./silent-webfonts",
       "description": "Webfonts fail silently: request every face you use, and measure what actually loaded instead of trusting an availability check."
+    },
+    {
+      "name": "mac-disk-cleanup",
+      "source": "./mac-disk-cleanup",
+      "description": "Finds what is using disk space on a Mac and safely deletes it, one approved item at a time."
     }
   ]
 }
