@@ -1,0 +1,12 @@
+{
+  "name": "browser-boundaries",
+  "version": "0.1.0",
+  "description": "Three boundaries a browser app has to get right: what it spends on metered vendor APIs, what it can actually enforce, and what it keeps for a user who has not signed in yet.",
+  "author": {
+    "name": "Alex Wong",
+    "url": "https://github.com/aleexwong"
+  },
+  "repository": "https://github.com/aleexwong/claude-skills",
+  "license": "MIT",
+  "keywords": ["frontend", "security", "rate-limiting", "caching", "firebase", "authentication", "cost-control"]
+}
